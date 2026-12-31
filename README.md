@@ -1,6 +1,8 @@
 # UB Tools
 
-A curated collection of web-based utilities and productivity tools built with React.
+UB Tools brings small web apps together in a React directory. Browse by task to find a QR code scanner, a weather dashboard, a text-to-speech tool, and other utilities.
+
+![UB Tools preview](./preview.png)
 
 ## Available Tools
 
